@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="OnF Holidays">
+  <rect width="64" height="64" rx="14" fill="#12293D"/>
+  <path d="M10 43 26 19l9.5 14L41 25l13 18H10Z" fill="none" stroke="#E3C48F" stroke-width="3.2" stroke-linejoin="round"/>
+  <circle cx="47" cy="17" r="5" fill="#B4883F"/>
+</svg>
